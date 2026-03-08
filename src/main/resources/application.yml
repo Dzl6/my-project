@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/testdb?useSSL=false&serverTimezone=UTC
+    username: root
+    password: 1234
+    #driver-class-name: com.mysql.cj.jdbc.Driver
+
+  mybatis:
+    configuration:
+      map-underscore-to-camel-case: true
+      redis:
+        host: localhost
+        port: 6379
+  application:
+    name: demo2
+
